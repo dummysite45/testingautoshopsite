@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Our Team | Crimson Gloss Detailing</title>
+<title>Crimson Gloss Detailing | Demo Site</title>
+<meta name="description" content="Demo concept site for a premium car detailing studio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -197,19 +198,6 @@ footer p+p{margin-top:6px;font-size:.8rem;opacity:.7}
 @media(max-width:900px){.bk{grid-template-columns:1fr}.sum{position:static}}
 @media(max-width:520px){.opts,.row2{grid-template-columns:1fr}.bkmain{padding:24px 18px}}
 
-
-/* v3 liquid glass + real car */
-.glass{-webkit-backdrop-filter:blur(22px) saturate(210%) brightness(1.08);backdrop-filter:blur(22px) saturate(210%) brightness(1.08)}
-.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(255,255,255,0) 32%,rgba(255,80,96,.55) 72%,rgba(255,255,255,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
-.orb{position:fixed;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.55),rgba(255,255,255,.08) 35%,rgba(255,40,60,.18) 70%);box-shadow:inset 0 0 40px rgba(255,255,255,.2),inset -10px -14px 40px rgba(255,0,30,.3),0 30px 60px rgba(0,0,0,.4);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:bob 9s ease-in-out infinite alternate}
-.o1{width:130px;height:130px;left:5vw;top:62vh}.o2{width:80px;height:80px;right:9vw;top:24vh;animation-delay:-3s}.o3{width:190px;height:190px;right:-50px;bottom:12vh;animation-delay:-6s}
-@keyframes bob{to{transform:translateY(-34px) rotate(12deg)}}
-.lgfx nav.glass,.lgfx .pill.glass,.lgfx .ctl.glass,.lgfx .sum.glass{backdrop-filter:url(#lgl) blur(10px) saturate(200%)}
-.ld{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:12px 22px;border-radius:99px;font-size:.9rem;z-index:2}
-.track img{width:330px;height:auto;margin-right:60px;flex:none;filter:drop-shadow(0 16px 16px rgba(225,11,31,.35))}
-.links a.act{color:#fff}
-@media(max-width:900px){.track img{width:230px;margin-right:40px}.o3{display:none}}
-
 /* mobile */
 @media(max-width:900px){
  .grid3,.contact{grid-template-columns:1fr}
@@ -234,99 +222,284 @@ footer p+p{margin-top:6px;font-size:.8rem;opacity:.7}
  .hint{font-size:.7rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-.tp{padding-top:150px;text-align:center}
-.tp h1{font-size:clamp(2.4rem,6.4vw,5rem)}
-.tp .lead{color:var(--mut);max-width:560px;margin:18px auto 0;font-size:1.12rem}
-.owner{display:grid;grid-template-columns:auto 1fr;gap:38px;align-items:center;padding:44px;margin-top:56px;text-align:left}
-.owner .av{width:220px;height:220px;margin:0}
-.owner h2{font-size:clamp(1.9rem,4vw,2.8rem)}
-.owner .role{color:var(--red2);font-weight:600;margin:6px 0 14px}
-.owner p{color:#d6d6dc;max-width:560px}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tags span{padding:6px 14px;border-radius:99px;font-size:.8rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
-.crew{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1200px;text-align:left}
-.pc{padding:26px 18px 24px;text-align:center;cursor:pointer;transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .3s;border:0;color:inherit;font:inherit;width:100%}
-.pc:hover{box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),0 30px 80px rgba(225,11,31,.35)}
-.av{border-radius:50%;display:block;margin:0 auto 16px;width:128px;height:128px;box-shadow:0 0 0 3px rgba(255,255,255,.28),0 14px 40px rgba(225,11,31,.45);transition:.4s}
-.pc .av{transform:translateZ(40px)}.pc:hover .av{transform:translateZ(60px) scale(1.07)}
-.pc h3{font-size:1.15rem;transform:translateZ(26px)}.pc small{display:block;color:var(--red2);margin-top:4px;transform:translateZ(18px)}
-.pc em{display:block;font-style:normal;color:var(--mut);font-size:.8rem;margin-top:10px}
-.blink{animation:blink 4.5s infinite;transform-box:fill-box;transform-origin:center}
-@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
-.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.3s;padding:18px}
-.modal.on{opacity:1;visibility:visible}
-.mc{width:min(500px,100%);padding:38px 28px 32px;text-align:center;transform:scale(.9) translateY(30px);transition:.45s cubic-bezier(.2,.9,.3,1.2)}
-.modal.on .mc{transform:none}
-.mc .av{width:150px;height:150px}.mc h3{font-size:1.7rem}.mc .role{color:var(--red2);margin:4px 0 14px;font-weight:600}.mc p{color:#d6d6dc}.mc .tags{justify-content:center;margin:16px 0 22px}
-.x{position:absolute!important;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-size:1.2rem;cursor:pointer}
-.cta{justify-content:center}
-.ctab{padding:48px 28px;text-align:center}.ctab h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:12px}.ctab p{color:var(--mut);margin-bottom:24px}
-@media(max-width:900px){.crew{grid-template-columns:repeat(2,1fr)}.owner{grid-template-columns:1fr;text-align:center;padding:32px 22px}.owner .av{margin:auto}.owner p{margin:auto}.owner .tags{justify-content:center}}
-@media(max-width:480px){.crew{gap:12px}.pc{padding:20px 10px}.av{width:100px;height:100px}.pc h3{font-size:1rem}}
 </style>
 </head>
 <body>
 <div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 <div class="glow" id="glow"></div>
-<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lgl" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".007 .012" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="2" result="b"/><feDisplacementMap in="SourceGraphic" in2="b" scale="38" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+
+<!-- reusable car -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a6a"/><stop offset=".45" stop-color="#e10b1f"/><stop offset="1" stop-color="#4a0008"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2f3a"/><stop offset=".5" stop-color="#0a0b10"/><stop offset="1" stop-color="#3a3f4a"/></linearGradient>
+<symbol id="car" viewBox="0 0 400 130">
+<ellipse cx="200" cy="120" rx="185" ry="7" fill="#000" opacity=".5"/>
+<path d="M8 96C8 82 28 78 58 74L118 52C150 30 222 28 258 48L332 62C372 68 394 80 394 96V104H8Z" fill="url(#paint)"/>
+<path d="M126 55C152 41 216 39 246 53L252 64H118Z" fill="url(#glass)"/>
+<path d="M50 80C120 70 280 70 380 82" stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none"/>
+<path d="M140 45C170 36 215 36 238 46" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="372" y="84" width="20" height="6" rx="3" fill="#fff"/><rect x="10" y="86" width="14" height="6" rx="3" fill="#ff1a2e"/>
+<g><circle cx="95" cy="104" r="24" fill="#08080a"/><circle cx="95" cy="104" r="14" fill="#c9ccd4"/><circle cx="95" cy="104" r="5" fill="#222"/></g>
+<g><circle cx="305" cy="104" r="24" fill="#08080a"/><circle cx="305" cy="104" r="14" fill="#c9ccd4"/><circle cx="305" cy="104" r="5" fill="#222"/></g>
+</symbol>
+</defs></svg>
 
 <nav class="glass" id="nav">
- <a href="index.html#top" class="logo"><i></i>Crimson Gloss</a>
+ <a href="#top" class="logo"><i></i>Crimson Gloss</a>
  <div class="links" id="links">
-  <a href="index.html#services">Services</a><a href="index.html#results">Results</a><a href="index.html#book">Book</a><a href="index.html#process">Process</a><a href="team.html" class="act">Team</a><a href="index.html#contact">Contact</a>
+  <a href="#services">Services</a><a href="#results">Results</a><a href="#book">Book</a><a href="#process">Process</a><a href="#contact">Contact</a>
  </div>
  <div style="display:flex;gap:10px;align-items:center">
-  <a href="index.html#book" class="btn sm">Book now</a>
+  <a href="#book" class="btn sm">Book now</a>
   <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
  </div>
 </nav>
-<header class="tp"><div class="wrap">
- <div class="pill glass rv"><span style="color:var(--red2)">&#9679;</span> The people behind the shine</div>
- <h1 class="rv d1">Meet the Crimson Gloss crew.</h1>
- <p class="lead rv d2">Eight detailers, one obsession: paint that looks perfect under any light. Tap a card to get to know each of us.</p>
- <div class="glass owner rv" id="owner"></div>
-</div></header>
-<section style="padding-top:60px"><div class="wrap"><div class="crew" id="crew"></div></div></section>
-<section style="padding-top:0"><div class="wrap"><div class="glass ctab rv"><h2>Ready to meet your detailer?</h2><p>Pick your services and a time, and we will match you with the right person.</p><a href="index.html#book" class="btn">Book a detail</a></div></div></section>
-<div class="modal" id="md"><div class="glass mc" id="mc"></div></div>
-<footer><p>&copy; 2026 Crimson Gloss Detailing. All rights reserved.</p><p>Concept demo site. All people, names and contact details are fictional.</p></footer>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <div class="pill glass rv"><span style="color:var(--red2)">&#9679;</span> Now booking: winter ceramic coating</div>
+   <h1 class="rv d1">Paint that looks <em>wet</em> even when it's dry.</h1>
+   <p class="lead rv d2">Crimson Gloss is a mobile detailing studio. We correct, coat and protect your car until it throws back reflections like glass.</p>
+   <div class="cta rv d3"><a href="#book" class="btn">Book a detail</a><a href="#results" class="btn ghost">See the difference</a></div>
+  </div>
+  <div id="stage"><div class="ctl glass"><button class="sw on" data-c="d8001a" aria-label="Red"></button><button class="sw" data-c="0a0a0d" aria-label="Black"></button><button class="sw" data-c="b4b9c4" aria-label="Silver"></button><button class="sw" data-c="0a2fd6" aria-label="Blue"></button><button class="chip" id="lt">Headlights</button></div><div class="hint glass">Drag to spin. Pick a color.</div></div>
+ </div>
+ <div class="scroll"></div>
+</header>
+
+<div class="road" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section>
+ <div class="wrap stats">
+  <div class="glass stat rv"><b data-n="4800">0</b><span>cars detailed</span></div>
+  <div class="glass stat rv d1"><b data-n="12">0</b><span>years in business</span></div>
+  <div class="glass stat rv d2"><b data-n="98">0</b><span>% rebook within a year</span></div>
+  <div class="glass stat rv d3"><b data-n="9">0</b><span>year coating warranty</span></div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="head rv"><h2>Everything your paint needs, nothing it doesn't.</h2><p>Every service is done by hand in our climate-controlled bay or at your driveway.</p></div>
+  <div class="grid3">
+   <div class="glass card rv" data-tilt><div class="ico">&#10024;</div><h3>Paint correction</h3><p>Multi-stage machine polishing removes swirls, haze and light scratches to reveal true colour.</p></div>
+   <div class="glass card rv d1" data-tilt><div class="ico">&#128737;</div><h3>Ceramic coating</h3><p>A hard, hydrophobic shell that repels dirt and holds its gloss for years instead of weeks.</p></div>
+   <div class="glass card rv d2" data-tilt><div class="ico">&#128739;</div><h3>Interior revival</h3><p>Steam cleaning, leather conditioning and odour removal that make the cabin feel new again.</p></div>
+   <div class="glass card rv" data-tilt><div class="ico">&#128167;</div><h3>Exotic wash</h3><p>A gentle two-bucket hand wash with pH-neutral soaps, safe for matte, wrapped and show cars.</p></div>
+   <div class="glass card rv d1" data-tilt><div class="ico">&#9881;</div><h3>Engine and wheels</h3><p>Degrease, detail and dress the parts most shops skip, from calipers to the engine bay.</p></div>
+   <div class="glass card rv d2" data-tilt><div class="ico">&#128663;</div><h3>Mobile service</h3><p>Fully equipped van with its own water and power. We come to your home or office.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="results">
+ <div class="wrap">
+  <div class="head rv"><h2>Same car. Slide to clean it.</h2><p>Same car, same afternoon. Drag the handle to compare.</p></div>
+  <div class="ba rv" id="ba">
+   <div id="baStage"></div>
+   <span class="tag glass l">Before</span><span class="tag glass r">After</span>
+   <div class="bar" id="bar"></div>
+   <input type="range" min="0" max="100" value="50" id="rng" aria-label="Before and after slider">
+  </div>
+ </div>
+</section>
+
+<section id="book"><div class="wrap">
+ <div class="head rv"><h2>Build your booking in four steps.</h2><p>Pick what your car needs. Your quote updates live as you choose.</p></div>
+ <div class="bk">
+  <div class="glass bkmain rv"><div class="prog"><i id="pg"></i></div><div id="steps"></div><div class="done" id="done"></div><div class="err" id="err"></div>
+   <div class="nav2" id="nv"><button class="btn ghost" id="back" type="button">Back</button><button class="btn" id="next" type="button">Continue</button></div></div>
+  <aside class="glass sum rv d1"><h3>Your quote</h3><ul id="lines"></ul><div class="tot"><span>Estimated total</span><b id="tot">$0</b></div><small id="meta"></small><small>A $50 deposit secures your slot. Final price is confirmed at inspection.</small></aside>
+ </div></div></section>
+
+<section id="process">
+ <div class="wrap">
+  <div class="head rv"><h2>How a detail day works.</h2></div>
+  <div class="steps">
+   <div class="glass step rv"><h3>Inspect</h3><p>We check your paint under bright lights and agree on a plan and price.</p></div>
+   <div class="glass step rv d1"><h3>Decontaminate</h3><p>Foam bath, iron remover and clay lift what washing can't.</p></div>
+   <div class="glass step rv d2"><h3>Correct and coat</h3><p>Machine polish, then lock the finish in with protection.</p></div>
+   <div class="glass step rv d3"><h3>Hand over</h3><p>A final walkaround, care guide and your keys back.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="head rv"><h2>Owners who stopped washing their own cars.</h2></div>
+  <div class="grid3">
+   <div class="glass rev rv"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><q>My black Mustang looked better than the day I bought it. People ask at gas stations if it's new.</q><b>Marcus T.</b><span>Ceramic coating</span></div>
+   <div class="glass rev rv d1"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><q>They came to my office, worked all day, and my car was spotless inside and out by 5 pm.</q><b>Priya S.</b><span>Crimson package</span></div>
+   <div class="glass rev rv d2"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><q>Removed swirl marks two other shops told me were permanent. Worth every dollar.</q><b>Daniel R.</b><span>Paint correction</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap contact">
+  <div class="glass info rv">
+   <h2>Let's make it shine.</h2>
+   <p style="color:var(--mut);margin-bottom:24px">Tell us about your car and we'll reply within a few hours with a quote.</p>
+   <a class="row" href="tel:+15550100142"><div class="ico glass">&#9742;</div><div><b>(555) 010-0142</b><br><span style="color:var(--mut);font-size:.9rem">Mon to Sat, 8am to 6pm</span></div></a>
+   <a class="row" href="mailto:hello@crimsongloss.example"><div class="ico glass">&#9993;</div><div><b>hello@crimsongloss.example</b><br><span style="color:var(--mut);font-size:.9rem">We reply fast</span></div></a>
+   <a class="row" href="#contact"><div class="ico glass">&#9906;</div><div><b>100 Showroom Ave, Anytown</b><br><span style="color:var(--mut);font-size:.9rem">Or we come to you</span></div></a>
+  </div>
+  <div class="glass info rv d1"><h2>Hours</h2><p style="color:var(--mut)">Mon to Sat, 8am to 6pm. Sunday by appointment.</p><p style="margin-top:14px">Service area: Anytown and 25 miles around. Questions before you book? Call or email and we reply the same day.</p><a href="#book" class="btn" style="margin-top:22px">Start a booking</a></div>
+ </div>
+</section>
+
+<footer>
+ <p>&copy; 2026 Crimson Gloss Detailing. All rights reserved.</p>
+ <p>Concept demo site. Business, phone and email are fictional.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
 var $=function(q){return document.querySelector(q)},$$=function(q){return [].slice.call(document.querySelectorAll(q))};
-if(/Chrome\//.test(navigator.userAgent)&&!/Edg|OPR|Mobi|Android/.test(navigator.userAgent))document.documentElement.classList.add('lgfx');
-var bg=$('#burger'),lk=$('#links');bg.onclick=function(){bg.classList.toggle('on');lk.classList.toggle('open')};
-$$('#links a').forEach(function(a){a.addEventListener('click',function(){bg.classList.remove('on');lk.classList.remove('open')})});
-var g=$('#glow');document.addEventListener('pointermove',function(e){g.style.left=e.clientX+'px';g.style.top=e.clientY+'px';var el=e.target.closest&&e.target.closest('.glass');if(el){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')}});
-function av(a,u,c){var s='<svg viewBox="0 0 120 120" class="'+c+'" role="img" aria-label="Avatar of '+a.n+'"><defs><linearGradient id="g'+u+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+a.bg+'"/><stop offset="1" stop-color="#14060a"/></linearGradient></defs><rect width="120" height="120" fill="url(#g'+u+')"/>';
- if(a.hs==1)s+='<path d="M28 52C22 18 98 18 92 52L100 112H20Z" fill="'+a.hr+'"/>';
- s+='<path d="M12 122C12 98 34 92 60 92C86 92 108 98 108 122Z" fill="'+a.sh+'"/><path d="M48 92L60 106L72 92Z" fill="#f4f4f6" opacity=".9"/><rect x="51" y="78" width="18" height="18" rx="6" fill="'+a.sk+'"/><rect x="51" y="86" width="18" height="8" fill="#000" opacity=".15"/><circle cx="34" cy="64" r="5" fill="'+a.sk+'"/><circle cx="86" cy="64" r="5" fill="'+a.sk+'"/><ellipse cx="60" cy="62" rx="26" ry="29" fill="'+a.sk+'"/>';
- if(a.bd)s+='<path d="M35 66C38 98 82 98 85 66C80 84 40 84 35 66Z" fill="'+a.hr+'"/>';
- s+='<ellipse class="blink" cx="50" cy="60" rx="3" ry="3.6" fill="#1a1a1a"/><ellipse class="blink" cx="70" cy="60" rx="3" ry="3.6" fill="#1a1a1a"/><path d="M44 52Q50 49 56 52M64 52Q70 49 76 52" stroke="'+a.hr+'" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M60 62L57 71H62" stroke="#000" stroke-opacity=".25" fill="none" stroke-width="1.6"/><path d="M50 76Q60 84 70 76" stroke="#7a2b2b" stroke-width="2.6" fill="none" stroke-linecap="round"/>';
- var f=a.hs;if(f<2)s+='<path d="M33 54C30 22 90 22 87 54C80 40 40 40 33 54Z" fill="'+a.hr+'"/>';
- if(f==2)s+='<path d="M33 54C30 22 90 22 87 54C80 40 40 40 33 54Z" fill="'+a.hr+'"/><circle cx="60" cy="22" r="11" fill="'+a.hr+'"/>';
- if(f==3)[[38,34],[50,27],[62,25],[74,28],[84,36]].forEach(function(p){s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="13" fill="'+a.hr+'"/>'});
- if(f==4)s+='<path d="M30 52C28 20 92 20 90 52Z" fill="#e10b1f"/><path d="M60 46H100Q100 53 86 53H60Z" fill="#a80012"/>';
- if(a.gl)s+='<g fill="none" stroke="#111" stroke-width="2"><circle cx="50" cy="60" r="8"/><circle cx="70" cy="60" r="8"/><path d="M58 60H62"/></g>';
- return s+'</svg>'}
-var P=[
-{n:'Marcus Vale',r:'Founder and Owner',b:'Marcus started Crimson Gloss in a one-car garage in 2014. He still inspects every ceramic coating before it leaves the shop and greets most customers by name.',t:['Ceramic coating','Show cars','12 years'],sk:'#c68a62',hr:'#1a1210',hs:0,sh:'#e10b1f',bd:1,bg:'#ff3b4e'},
-{n:'Elena Ruiz',r:'Operations Manager',b:'Elena keeps the schedule, the supplies and the crew running smoothly, so your appointment starts on time and ends with a spotless car.',t:['Scheduling','Quality control','9 years'],sk:'#e0ac86',hr:'#3a1d12',hs:1,sh:'#2b2b33',bd:0,bg:'#c20014'},
-{n:'Dante Brooks',r:'Lead Detailer',b:'Dante is our ceramic coating specialist. He has coated everything from daily commuters to six-figure exotics.',t:['Ceramic coating','Exotics'],sk:'#7a4a2e',hr:'#0d0a09',hs:3,sh:'#3a3a44',bd:0,bg:'#ff3b4e'},
-{n:'Priya Nair',r:'Paint Correction Technician',b:'Priya can spot a swirl mark from across the room. Her multi-stage polishing brings back depth that owners thought was gone for good.',t:['Paint correction','Polishing'],sk:'#b87a52',hr:'#120c0b',hs:2,sh:'#e10b1f',bd:0,bg:'#8a000f'},
-{n:'Jordan Kim',r:'Interior Specialist',b:'Jordan handles steam cleaning, leather care and odor removal. Expect the cabin to smell like nothing at all, in the best way.',t:['Interior','Leather care'],sk:'#e8c39e',hr:'#1b1b1f',hs:0,sh:'#2b2b33',bd:0,gl:1,bg:'#ff3b4e'},
-{n:'Tomas Weber',r:'Mobile Detailing Lead',b:'Tomas drives the van to your home or office and sets up a full detailing bay in your driveway. Rain or shine, he gets it done.',t:['Mobile service','Wash and wax'],sk:'#efc7a4',hr:'#7a4a22',hs:4,sh:'#3a3a44',bd:1,bg:'#c20014'},
-{n:'Aisha Bell',r:'Customer Care and Bookings',b:'Aisha answers your calls, builds your quote and makes sure you know exactly what to expect before you ever drop off your keys.',t:['Bookings','Customer care'],sk:'#6a3f29',hr:'#0d0807',hs:1,sh:'#e10b1f',bd:0,bg:'#ff5a6a'},
-{n:'Chris Dalton',r:'Wash and Prep Technician',b:'Chris is the first to touch every car, with foam, clay and a careful hand wash that sets up the rest of the detail.',t:['Hand wash','Decontamination'],sk:'#d9a47c',hr:'#2a1a10',hs:3,sh:'#2b2b33',bd:1,gl:1,bg:'#8a000f'}];
-P.forEach(function(p,i){p.i=i});
-var o=P[0];
-$('#owner').innerHTML=av(o,'o','av')+'<div><h2>'+o.n+'</h2><div class="role">'+o.r+'</div><p>'+o.b+'</p><div class="tags">'+o.t.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div></div>';
-$('#crew').innerHTML=P.slice(1).map(function(p){return '<button type="button" class="glass pc rv" data-i="'+p.i+'">'+av(p,'c'+p.i,'av')+'<h3>'+p.n+'</h3><small>'+p.r+'</small><em>Tap to meet</em></button>'}).join('');
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});$$('.rv').forEach(function(x){io.observe(x)});
-$$('.pc').forEach(function(c){c.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg) translateZ(10px)'});c.addEventListener('pointerleave',function(){c.style.transform=''});
- c.onclick=function(){var p=P[+c.dataset.i];$('#mc').innerHTML='<button class="x" type="button" aria-label="Close">&times;</button>'+av(p,'m'+p.i,'av')+'<h3>'+p.n+'</h3><div class="role">'+p.r+'</div><p>'+p.b+'</p><div class="tags">'+p.t.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div><a class="btn" href="index.html#book">Book a detail</a>';$('#md').classList.add('on');$('#mc .x').onclick=close}});
-function close(){$('#md').classList.remove('on')}
-$('#md').onclick=function(e){if(e.target===this)close()};addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+var t0=$('#track'),h='';for(var i=0;i<12;i++)h+='<svg viewBox="0 0 400 130"><use href="#car"/></svg>';t0.innerHTML=h;
+var bg=$('#burger'),lk=$('#links');
+bg.onclick=function(){bg.classList.toggle('on');lk.classList.toggle('open')};
+$$('#links a').forEach(function(a){a.onclick=function(){bg.classList.remove('on');lk.classList.remove('open')}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);var c=e.target.querySelector('[data-n]');if(c)count(c)}})},{threshold:.12});
+$$('.rv').forEach(function(x){io.observe(x)});
+function count(el){var n=+el.dataset.n,s=null;(function f(ts){s=s||ts;var p=Math.min((ts-s)/1600,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(f)})(performance.now())}
+var g=$('#glow');
+document.addEventListener('pointermove',function(e){g.style.left=e.clientX+'px';g.style.top=e.clientY+'px';var el=e.target.closest&&e.target.closest('.glass');if(el){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')}});
+$$('[data-tilt]').forEach(function(c){c.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg) translateZ(10px)'});c.addEventListener('pointerleave',function(){c.style.transform=''})});
+
+/* ---------- booking ---------- */
+var SZ=[['Compact or coupe','Mini to sports coupe',1],['Sedan or crossover','Everyday family cars',1.15],['SUV or truck','Large and tall vehicles',1.35],['Exotic or luxury','High-end and show cars',1.6]],
+CD=[['Lightly dusty','Quick refresh',1],['Daily driver','Normal road grime',1.15],['Very dirty','Mud, salt, pet hair',1.4]],
+SV=[['Exterior hand wash','Foam bath and hand dry',60,1],['Interior deep clean','Vacuum, steam, wipe-down',120,2],['Clay bar decontamination','Lifts bonded grit',90,1.5],['Paint correction','Removes swirls and scratches',350,5],['Ceramic coating','2 year hydrophobic shell',650,6],['Headlight restoration','Clears yellowed lenses',90,1],['Engine bay detail','Degrease and dress',80,1.5],['Pet hair and odor removal','Deep extraction',70,1.5]],
+WX=[['No wax','Skip it',0],['Carnauba paste wax','Deep, warm gloss',45],['Synthetic sealant','6 months of protection',70],['Hybrid ceramic wax','Slick, water-beading',95]],
+AD=[['Tire dressing','Satin black finish',20],['Leather conditioning','Seats and trim',55],['Glass water repellent','Rain beads off',40],['Floor mat shampoo','Deep clean mats',30]],
+LC=[['Drop off at our shop','Open Mon to Sat, 8 to 6',0],['We come to you','Mobile van, 25 mile radius',40]],
+TS=['8:00 AM','10:00 AM','12:00 PM','2:00 PM','4:00 PM'];
+var S={sz:1,cd:1,sv:[],wx:0,ad:[],lc:0,slot:-1},step=0;
+function op(k,A,r){return '<div class="opts">'+A.map(function(a,i){var m=(k==='sv'||k==='ad')?S[k].indexOf(i)>=0:S[k]===i;return '<button type="button" class="opt'+(m?' on':'')+'" data-g="'+k+'" data-i="'+i+'"><span>'+a[0]+'<small>'+a[1]+'</small></span>'+(r?'<em>'+r(a)+'</em>':'')+'</button>'}).join('')+'</div>'}
+var free=function(a){return a[2]?'+$'+a[2]:'Free'};
+$('#steps').innerHTML=
+'<div class="stp on"><h3>Tell us about your car</h3><p>This sets your base price.</p>'+op('sz',SZ)+'<h4>How dirty is it right now?</h4>'+op('cd',CD)+'</div>'+
+'<div class="stp"><h3>What does it need?</h3><p>Pick one or more. Three or more services save 10%.</p>'+op('sv',SV,function(a){return 'from $'+a[2]})+'<h4>Wax and finish</h4>'+op('wx',WX,free)+'<h4>Extras</h4>'+op('ad',AD,function(a){return '+$'+a[2]})+'</div>'+
+'<div class="stp"><h3>Where and when?</h3><p>Choose a spot and a time that suits you.</p>'+op('lc',LC,free)+'<div class="row2"><div class="f"><input id="dt" type="date" placeholder=" "><label for="dt">Date</label></div><div class="f"><input id="mk" placeholder=" "><label for="mk">Car make, model, year</label></div></div><h4>Pick a time</h4><div class="slots" id="slots"></div></div>'+
+'<div class="stp"><h3>Almost done</h3><p>Where should we send your confirmation?</p><div class="row2"><div class="f"><input id="nm" placeholder=" "><label for="nm">Full name</label></div><div class="f"><input id="ph" type="tel" placeholder=" "><label for="ph">Phone</label></div></div><div class="f" style="margin-top:14px"><input id="em" type="email" placeholder=" "><label for="em">Email</label></div><div class="f" style="margin-top:14px"><textarea id="nt" rows="3" placeholder=" "></textarea><label for="nt">Notes: scratches, pet hair, gate code</label></div></div>';
+function quote(){var m=SZ[S.sz][2]*CD[S.cd][2],z=SZ[S.sz][2],L=[],a=0,hr=0,i;
+ S.sv.forEach(function(k){var p=Math.round(SV[k][2]*m/5)*5;a+=p;hr+=SV[k][3]*(m>1.4?1.25:1);L.push([SV[k][0],p])});
+ var d=S.sv.length>2?Math.round(a*.1):0,t=a-d;
+ if(S.wx){i=Math.round(WX[S.wx][2]*z);L.push([WX[S.wx][0],i]);t+=i}
+ S.ad.forEach(function(k){i=Math.round(AD[k][2]*z/5)*5;L.push([AD[k][0],i]);t+=i;hr+=.5});
+ if(S.lc){L.push(['Mobile service fee',40]);t+=40}
+ $('#lines').innerHTML=L.length?L.map(function(l){return '<li><span>'+l[0]+'</span><b>$'+l[1]+'</b></li>'}).join('')+(d?'<li><span>Bundle savings, 10% off</span><b>-$'+d+'</b></li>':''):'<li><span>Choose services and your price builds here.</span></li>';
+ $('#tot').textContent='$'+t.toLocaleString();
+ $('#meta').textContent=SZ[S.sz][0]+', '+CD[S.cd][0].toLowerCase()+(hr?'. About '+Math.round(hr*2)/2+' hours of work.':'.');
+ return t}
+function slots(){var d=$('#dt').value,n=d?+d.slice(8):0;$('#slots').innerHTML=d?TS.map(function(t,i){var x=(n+i)%4===0;if(x&&S.slot===i)S.slot=-1;return '<button type="button" class="opt'+(S.slot===i?' on':'')+'" data-g="slot" data-i="'+i+'"'+(x?' disabled':'')+'>'+t+'</button>'}).join(''):'<span style="color:var(--mut)">Pick a date to see open times.</span>'}
+$('#dt').min=new Date().toISOString().slice(0,10);$('#dt').onchange=slots;slots();quote();
+$('#book').addEventListener('click',function(e){var o=e.target.closest('.opt');if(!o||o.disabled)return;var k=o.dataset.g,i=+o.dataset.i;
+ if(k==='sv'||k==='ad'){var a=S[k],j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);o.classList.toggle('on')}
+ else{S[k]=i;$$('[data-g="'+k+'"]').forEach(function(x){x.classList.toggle('on',+x.dataset.i===i)})}
+ quote()});
+function go(n){step=n;$$('.stp').forEach(function(x,i){x.classList.toggle('on',i===n)});$('#pg').style.width=(n+1)*25+'%';$('#back').style.visibility=n?'visible':'hidden';$('#next').textContent=n===3?'Confirm booking':'Continue';$('#err').textContent='';$('#book .bkmain').scrollIntoView({behavior:'smooth',block:'start'})}
+$('#back').style.visibility='hidden';
+$('#back').onclick=function(){go(step-1)};
+$('#next').onclick=function(){var m='';
+ if(step===1&&!S.sv.length)m='Choose at least one service to continue.';
+ if(step===2&&(!$('#dt').value||S.slot<0||!$('#mk').value.trim()))m='Add your car, pick a date and choose an open time.';
+ if(step===3&&(!$('#nm').value.trim()||!/\S+@\S+\.\S+/.test($('#em').value)||$('#ph').value.replace(/\D/g,'').length<7))m='Enter your name, a valid email and a phone number.';
+ if(m){$('#err').textContent=m;return}
+ if(step<3){go(step+1);return}
+ var t=quote(),ref='CG-'+Math.random().toString(36).slice(2,6).toUpperCase()+(Math.floor(Math.random()*90)+10);
+ $('#steps').style.display=$('#nv').style.display=$('#err').style.display='none';$('#pg').style.width='100%';
+ var dn=$('#done');dn.style.display='block';
+ dn.innerHTML='<div class="ico" style="margin:auto;transform:none">&#10003;</div><h3>You are booked, <span id="fn"></span>.</h3><p style="color:var(--mut)">Reference <b style="color:#fff">'+ref+'</b><br>'+$('#dt').value+' at '+TS[S.slot]+', '+(S.lc?'at your location':'at our shop')+'</p><p style="color:var(--mut);margin:12px 0 22px">Estimated total $'+t.toLocaleString()+'. This is a demo, so nothing was actually sent.</p><button class="btn" type="button" onclick="location.reload()">Make another booking</button>';
+ $('#fn').textContent=$('#nm').value.trim().split(' ')[0];$('#book .bkmain').scrollIntoView({behavior:'smooth',block:'start'})};
+
+/* ---------- 3D ---------- */
+if(!window.THREE)return;
+function mkR(el){var r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.outputEncoding=THREE.sRGBEncoding;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.1;el.appendChild(r.domElement);return r}
+function envTex(rd){var cv=document.createElement('canvas');cv.width=512;cv.height=256;var c=cv.getContext('2d'),gr=c.createLinearGradient(0,0,0,256);gr.addColorStop(0,'#667');gr.addColorStop(.5,'#18181c');gr.addColorStop(1,'#060606');c.fillStyle=gr;c.fillRect(0,0,512,256);c.fillStyle='#fff';[[30,35,120,24],[220,25,160,16],[400,45,90,28],[120,70,60,10]].forEach(function(a){c.fillRect(a[0],a[1],a[2],a[3])});c.fillStyle='#ff2a3c';c.fillRect(170,105,60,12);c.fillRect(340,110,70,10);var t=new THREE.CanvasTexture(cv);t.mapping=THREE.EquirectangularReflectionMapping;t.encoding=THREE.sRGBEncoding;return new THREE.PMREMGenerator(rd).fromEquirectangular(t).texture}
+function dirtTex(){var W=1024,H=512,cv=document.createElement('canvas');cv.width=W;cv.height=H;var c=cv.getContext('2d'),i,x,y,r;
+ c.fillStyle='rgba(176,158,130,.42)';c.fillRect(0,0,W,H);
+ for(i=0;i<5000;i++){c.fillStyle='rgba('+(90+Math.random()*80|0)+','+(70+Math.random()*60|0)+',50,'+Math.random()*.25+')';c.fillRect(Math.random()*W,Math.random()*H,2+Math.random()*3,2+Math.random()*3)}
+ var gd=c.createLinearGradient(0,H,0,H*.4);gd.addColorStop(0,'rgba(62,42,24,.97)');gd.addColorStop(.5,'rgba(84,60,36,.7)');gd.addColorStop(1,'rgba(90,66,40,0)');c.fillStyle=gd;c.fillRect(0,0,W,H);
+ for(i=0;i<450;i++){x=Math.random()*W;y=H-Math.random()*Math.random()*H*.6;r=2+Math.random()*9;c.fillStyle='rgba(58,40,24,'+(.3+Math.random()*.5)+')';c.beginPath();c.arc(x,y,r,0,7);c.fill()}
+ c.globalCompositeOperation='destination-out';
+ for(i=0;i<70;i++){x=Math.random()*W;y=Math.random()*H*.55;var l=40+Math.random()*180,w=2+Math.random()*7,sg=c.createLinearGradient(0,y,0,y+l);sg.addColorStop(0,'rgba(0,0,0,0)');sg.addColorStop(.2,'rgba(0,0,0,.55)');sg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=sg;c.fillRect(x,y,w,l)}
+ c.globalCompositeOperation='source-over';
+ for(i=0;i<160;i++){x=W*(.85+Math.random()*.15);y=Math.random()*H*.8;c.fillStyle='rgba(30,25,15,.8)';c.beginPath();c.arc(x,y,1+Math.random()*3,0,7);c.fill()}
+ var t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(1/4.6,1/1.5);t.offset.set(2.2/4.6,0);t.anisotropy=4;return t}
+var DT=dirtTex();
+function mkCar(dirty,col){
+ var G=new THREE.Group(),
+ pM=new THREE.MeshPhysicalMaterial({color:col,metalness:.6,roughness:dirty?.55:.2,clearcoat:dirty?0:1,clearcoatRoughness:.03,envMapIntensity:dirty?.6:1.5}),
+ gM=new THREE.MeshPhysicalMaterial({color:0x06070b,metalness:.9,roughness:dirty?.2:.04,clearcoat:dirty?0:1,envMapIntensity:dirty?.8:2}),
+ kM=new THREE.MeshStandardMaterial({color:0x08080a,roughness:.6}),
+ cM=new THREE.MeshStandardMaterial({color:dirty?0x6d6252:0xdde0e8,metalness:1,roughness:dirty?.7:.12}),
+ tM=new THREE.MeshStandardMaterial({color:dirty?0x2d2822:0x0b0b0b,roughness:dirty?.95:.6}),
+ hM=new THREE.MeshStandardMaterial({color:0xffffff,emissive:0xffffff,emissiveIntensity:.3,roughness:.1}),
+ rlM=new THREE.MeshStandardMaterial({color:0xff1020,emissive:0xff0015,emissiveIntensity:.8}),
+ dM=dirty?new THREE.MeshStandardMaterial({map:DT,transparent:true,roughness:1,metalness:0,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2}):null;
+ function add(geo,mat,x,y,z,sh,rz){var m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.rotation.z=rz||0;G.add(m);if(dM&&sh){var d=new THREE.Mesh(geo,dM);d.position.copy(m.position);d.rotation.copy(m.rotation);G.add(d)}return m}
+ var B=function(w,h,d){return new THREE.BoxGeometry(w,h,d)};
+ var s=new THREE.Shape();s.moveTo(-2.15,.32);s.lineTo(-2.15,.8);s.bezierCurveTo(-2.15,.95,-1.7,1,-1.3,1.02);s.lineTo(1.1,1.02);s.bezierCurveTo(1.6,1.02,2.1,.98,2.25,.78);s.lineTo(2.25,.32);s.lineTo(1.78,.38);s.absarc(1.35,.38,.43,0,Math.PI,false);s.lineTo(-.92,.38);s.absarc(-1.35,.38,.43,0,Math.PI,false);s.closePath();
+ add(new THREE.ExtrudeGeometry(s,{depth:1.5,bevelEnabled:true,bevelThickness:.15,bevelSize:.12,bevelSegments:6,curveSegments:24}),pM,0,0,-.75,true);
+ var w=new THREE.Shape();w.moveTo(-1.15,1.02);w.lineTo(-.55,1.55);w.lineTo(.5,1.55);w.lineTo(1.05,1.02);w.closePath();
+ add(new THREE.ExtrudeGeometry(w,{depth:1.4,bevelEnabled:false}),gM,0,0,-.7,true);
+ var rf=new THREE.Shape();rf.moveTo(-.62,1.5);rf.lineTo(-.5,1.6);rf.lineTo(.46,1.6);rf.lineTo(.58,1.5);rf.closePath();
+ add(new THREE.ExtrudeGeometry(rf,{depth:1.46,bevelEnabled:true,bevelThickness:.03,bevelSize:.03,bevelSegments:2}),pM,0,0,-.73,true);
+ [-.7,.7].forEach(function(z){add(B(.764,.06,.1),pM,.775,1.285,z,false,-.77);add(B(.8,.06,.1),pM,-.85,1.285,z,false,.72);add(B(.06,.53,.1),pM,-.1,1.285,z,false)});
+ add(B(3.9,.4,1.4),kM,0,.62,0);
+ [-1,1].forEach(function(q){var z=q*.903;
+  add(B(1.8,.1,.05),kM,0,.46,q*.9);add(B(.02,.55,.012),kM,.88,.7,z);add(B(.02,.55,.012),kM,-.2,.7,z);add(B(.02,.55,.012),kM,-1.28,.7,z);
+  add(B(.2,.03,.02),cM,.5,.93,q*.91);add(B(.2,.03,.02),cM,-.65,.93,q*.91);
+  add(B(.16,.1,.07),pM,.9,1.1,q*.95);
+  add(B(.1,.1,.36),hM,2.33,.78,q*.58);add(B(.1,.1,.4),rlM,-2.27,.82,q*.6);
+  var ex=new THREE.Mesh(new THREE.CylinderGeometry(.06,.06,.2,16),cM);ex.rotation.z=Math.PI/2;ex.position.set(-2.28,.42,q*.5);G.add(ex)});
+ add(B(.06,.16,.8),kM,2.36,.52,0);add(B(.03,.14,.34),new THREE.MeshStandardMaterial({color:0xeeeeee}),2.39,.45,0);add(B(.03,.14,.34),new THREE.MeshStandardMaterial({color:0xeeeeee}),-2.31,.5,0);
+ add(B(.3,.035,1.4),pM,-2.05,1.14,0);add(B(.05,.1,.05),kM,-2.05,1.08,.5);add(B(.05,.1,.05),kM,-2.05,1.08,-.5);
+ var wh=[];
+ [[-1.35,.72],[1.35,.72],[-1.35,-.72],[1.35,-.72]].forEach(function(p){
+  var q=new THREE.Group(),a=new THREE.Mesh(new THREE.CylinderGeometry(.4,.4,.3,36),tM);a.rotation.x=Math.PI/2;q.add(a);
+  var b=new THREE.Mesh(new THREE.CylinderGeometry(.28,.28,.32,28),kM);b.rotation.x=Math.PI/2;q.add(b);
+  for(var i=0;i<5;i++){var sp=new THREE.Mesh(new THREE.BoxGeometry(.06,.5,.34),cM);sp.rotation.z=i*Math.PI/5;q.add(sp)}
+  var hb=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,.36,16),cM);hb.rotation.x=Math.PI/2;q.add(hb);
+  q.position.set(p[0],.4,p[1]);G.add(q);wh.push(q)});
+ var sp=new THREE.SpotLight(0xfff0d8,0,14,.55,.6);sp.position.set(2.3,.8,0);sp.target.position.set(8,-.2,0);G.add(sp,sp.target);
+ return {g:G,pM:pM,hM:hM,wh:wh,sp:sp}}
+function mkScene(E,dirty,col){var sc=new THREE.Scene();sc.environment=E;sc.add(new THREE.AmbientLight(0xffffff,.3));
+ var k=new THREE.DirectionalLight(0xffffff,dirty?1:1.7);k.position.set(4,6,5);sc.add(k);
+ var rl=new THREE.PointLight(0xff1a2e,dirty?0:3,14);rl.position.set(-4,1.5,-3);sc.add(rl);
+ var c=mkCar(dirty,col);c.g.position.y=-.35;sc.add(c.g);
+ var f=new THREE.Mesh(new THREE.CircleGeometry(3.3,64),new THREE.MeshBasicMaterial({color:dirty?0x2a241d:0xff1a2e,transparent:true,opacity:dirty?.85:.14}));f.rotation.x=-Math.PI/2;f.position.y=-.36;sc.add(f);
+ var r=new THREE.Mesh(new THREE.RingGeometry(3.2,3.3,80),new THREE.MeshBasicMaterial({color:dirty?0x6b5a46:0xff1a2e,side:2,transparent:true,opacity:.7}));r.rotation.x=-Math.PI/2;r.position.y=-.35;sc.add(r);
+ return {sc:sc,c:c,rl:rl,ring:r}}
+function fit(rd,cam,el,d){var w=el.clientWidth,h=el.clientHeight,a=w/h;rd.setSize(w,h,false);cam.aspect=a;cam.position.set(0,2.2,a<1?d*1.35:a<1.5?d*1.12:d);cam.lookAt(0,.4,0);cam.updateProjectionMatrix()}
+
+var st=$('#stage'),r1=mkR(st),c1=new THREE.PerspectiveCamera(36,1,.1,100),H=mkScene(envTex(r1),false,0xd8001a);
+var bs=$('#baStage'),r2=mkR(bs),c2=new THREE.PerspectiveCamera(36,1,.1,100),E2=envTex(r2),D=mkScene(E2,true,0xd8001a),C=mkScene(E2,false,0xd8001a);
+function size(){fit(r1,c1,st,11.5);fit(r2,c2,bs,10)}addEventListener('resize',size);size();
+$$('.sw').forEach(function(b){b.style.background='#'+b.dataset.c;b.onclick=function(){$$('.sw').forEach(function(x){x.classList.remove('on')});b.classList.add('on');H.c.pM.color.set(parseInt(b.dataset.c,16))}});
+var lon=0;$('#lt').onclick=function(){lon=!lon;this.classList.toggle('on',lon);H.c.hM.emissiveIntensity=lon?4:.3;H.c.sp.intensity=lon?9:0};
+var drag=false,lx=0,vel=.006,rot=-.6,my=0,br=-.6,split=.5,auto=1,seen=null;
+st.addEventListener('pointerdown',function(e){if(e.target.closest('.ctl'))return;drag=true;lx=e.clientX;st.style.cursor='grabbing';var q=st.querySelector('.hint');if(q)q.style.opacity=0});
+addEventListener('pointerup',function(){drag=false;st.style.cursor='grab'});
+addEventListener('pointermove',function(e){my=e.clientY/innerHeight-.5;if(drag){vel=(e.clientX-lx)*.0045;rot+=vel;lx=e.clientX}});
+var rng=$('#rng'),bar=$('#bar');
+function setSplit(v){split=v/100;bar.style.left=v+'%';rng.value=v}
+rng.oninput=function(){setSplit(+rng.value)};rng.addEventListener('pointerdown',function(){auto=0});
+$('.ba .tag.l').textContent='Before';$('.ba .tag.r').textContent='After';
+var vH=1,vB=0,clk=new THREE.Clock();
+new IntersectionObserver(function(e){vH=e[0].isIntersecting}).observe(st);
+new IntersectionObserver(function(e){vB=e[0].isIntersecting;if(vB&&seen===null)seen=clk.getElapsedTime()},{threshold:.4}).observe(bs);
+(function loop(){requestAnimationFrame(loop);var t=clk.getElapsedTime();
+ if(vH){if(!drag){vel+=(.006-vel)*.03;rot+=vel}var c=H.c;c.g.rotation.y=rot;c.g.rotation.x=my*.08;c.g.position.y=-.35+Math.sin(t*1.5)*.03;c.wh.forEach(function(w){w.rotation.z-=.03});H.ring.material.opacity=.6+Math.sin(t*3)*.25;H.rl.position.set(Math.cos(t)*4,1.5,Math.sin(t)*4);r1.render(H.sc,c1)}
+ if(vB){br+=.006;[D,C].forEach(function(o){o.c.g.rotation.y=br;o.c.wh.forEach(function(w){w.rotation.z-=.02})});C.rl.position.set(Math.cos(t)*4,1.5,Math.sin(t)*4);
+  if(auto&&seen!==null){var dt=t-seen;if(dt<4)setSplit(50+38*Math.sin(dt*2.4)*(1-dt/4));else auto=0}
+  var W=bs.clientWidth,Hh=bs.clientHeight,x=W*split;r2.setScissorTest(true);r2.setViewport(0,0,W,Hh);r2.setScissor(0,0,x,Hh);r2.render(D.sc,c2);r2.setScissor(x,0,W-x,Hh);r2.render(C.sc,c2)}
+})();
 })();
 </script>
 </body>
